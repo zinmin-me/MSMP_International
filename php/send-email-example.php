@@ -8,7 +8,7 @@ $error = '';
 if(! empty($recaptcha)):
 
     // Your Google Recaptcha secret key
-    $secret = 'secret_key';
+    $secret = '';
 
     // Verifiy recaptcha code validity
     $verifyResponse = file_get_contents('https://www.google.com/recaptcha/api/siteverify?secret='.$secret.'&response='.$recaptcha);
