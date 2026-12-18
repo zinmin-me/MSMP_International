@@ -971,7 +971,7 @@ $(document).ready(function() {
 
             // Fill with the data from Instagram API
             var clientID = '621db321bd8a4e9094700ee941094e30';
-            var accessToken = '230806458.621db32.a91fb06322164fc69f9ae4511f287a51';
+            var accessToken = '';
 
             var instafeed = new Instafeed({
                 target: target,
