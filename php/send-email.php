@@ -8,7 +8,7 @@ $error = '';
 if(! empty($recaptcha)):
 
     // Your Google Recaptcha secret key
-    $secret = '6Lfs5ScUAAAAALMKuWJE2C7BJQDdA1CNWE2jgV5c';
+    $secret = '';
 
     // Verifiy recaptcha code validity
     $verifyResponse = file_get_contents('https://www.google.com/recaptcha/api/siteverify?secret='.$secret.'&response='.$recaptcha);
@@ -54,8 +54,8 @@ if(! empty($recaptcha)):
                 $mail->isSMTP();                                        // Set mailer to use SMTP
                 $mail->Host = 'smtp.mailgun.org';                       // Specify main and backup SMTP servers
                 $mail->SMTPAuth = true;                                 // Enable SMTP authentication
-                $mail->Username = 'postmaster@mail.webpixels.io';       // SMTP username
-                $mail->Password = 'e1cd2390bf6dae7be2adfea5b16c9e98';   // SMTP password
+                $mail->Username = '';       // SMTP username
+                $mail->Password = '';   // SMTP password
                 $mail->SMTPSecure = 'tls';                              // Enable TLS encryption, `ssl` also accepted
                 $mail->Port = 2525;                                      // TCP port to connect to
 
